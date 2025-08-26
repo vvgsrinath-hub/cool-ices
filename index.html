@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoolIce - Ice Cream Website</title>
+  <style>
+    /* Basic Styling */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffafc;
+      color: #333;
+    }
+
+    /* Header / Navigation */
+    header {
+      background: #ff7eb9;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to right, #ff7eb9, #ff65a3);
+      color: white;
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: white;
+      color: #ff65a3;
+      font-weight: bold;
+      border-radius: 25px;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background: #ffe4ef;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* Menu Section */
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <h1>🍦 CoolIce</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <h2>Welcome to CoolIce</h2>
+    <p>Fresh, creamy, and made with love ❤️</p>
+    <a href="#menu" class="btn">See Our Flavors</a>
+  </div>
+
+  <!-- MENU SECTION -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <p style="text-align:center;">Choose from our best-selling flavors</p>
+    <div class="menu-items">
+
+      <!-- Flavor 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=400" alt="Coffee Ice Cream">
+        <h3>Filter Coffee</h3>
+        <p>₹129</p>
+      </div>
+
+      <!-- Flavor 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?q=80&w=400" alt="Mango Ice Cream">
+        <h3>Mango Magic</h3>
+        <p>₹119</p>
+      </div>
+
+      <!-- Flavor 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=400" alt="Chocolate Ice Cream">
+        <h3>Belgian Chocolate</h3>
+        <p>₹139</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      At <b>CoolIce</b>, we make happiness in every scoop 🍨.  
+      Our ice creams are crafted with real fruits, premium chocolate, 
+      and lots of love. Come taste the difference!
+    </p>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">📍 Indiranagar, Bengaluru</p>
+    <p style="text-align:center;">📞 +91 98765 43210</p>
+    <p style="text-align:center;">📧 hello@coolice.in</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 CoolIce. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
